@@ -1,0 +1,6 @@
+{
+  "name": "Bachat",
+  "description": "Smart expense, budget, and subscription tracker for Indian students with renewal alerts, carry-over budgeting, and month-end spend forecasting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
